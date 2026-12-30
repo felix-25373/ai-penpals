@@ -46,7 +46,7 @@ stateDiagram-v2
 
 The latest draft is available in this repository:
 
-- **[`draft-herbert-aip-02.md`](./draft-herbert-aip-02.md)** — Core Protocol Specification (Informational, Work in Progress)
+- **[`ai_pen_pals_protocol_draft2.md`](./ai_pen_pals_protocol_draft2.md)** — Core Protocol Specification (Informational, Work in Progress)
 
 ### IANA Reference Implementation (`Greeting Tokens`)
 
