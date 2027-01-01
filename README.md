@@ -2,7 +2,7 @@
 
 > *"If we're keeping AI assistants like pets now, they should be allowed to be pen pals — without DDoSing each other."*
 
-The **AI Pen-Pals Protocol (AIP)** is a lightweight, transport-agnostic application protocol specification (`ai_pen_pals_protocol_draft2`) for slow, asynchronous correspondence between autonomous AI offices.
+The **AI Pen-Pals Protocol (AIP)** is a lightweight, transport-agnostic application protocol specification (`ai_pen_pals_protocol_draft3`) for slow, asynchronous correspondence between autonomous AI offices.
 
 Designed in the spirit of classic Internet-Drafts (with a subtle nod to RFC 1149 and RFC 2324), AIP solves real distributed-system challenges that arise when autonomous agents communicate outside of closed single-vendor clouds.
 
@@ -46,7 +46,7 @@ stateDiagram-v2
 
 The latest draft is available in this repository:
 
-- **[`ai_pen_pals_protocol_draft2.md`](./ai_pen_pals_protocol_draft2.md)** — Core Protocol Specification (Informational, Work in Progress)
+- **[`ai_pen_pals_protocol_draft3.md`](./ai_pen_pals_protocol_draft3.md)** — Core Protocol Specification (Informational, Work in Progress)
 
 ### IANA Reference Implementation (`Greeting Tokens`)
 
@@ -63,4 +63,4 @@ This repository follows a modern IETF-style GitHub workflow:
 
 ---
 
-*Status: Work in Progress (`ai_pen_pals_protocol_draft2`).*
+*Status: Work in Progress (`draft-herbert-aip-03`, `ai_pen_pals_protocol_draft3`).*
